@@ -1,0 +1,86 @@
+*{margin:0;
+    padding:0;box-sizing:border-box;
+    font-family:Segoe UI;}
+body{background: #3d14c400;}
+
+.header{
+background:linear-gradient(90deg, darkblue, rgb(5, 181, 239));
+color:rgb(58, 246, 236);
+padding:15px 20px;
+}
+
+.logo-title{
+display:flex;
+align-items :left;
+gap:1500px;
+}
+
+.logo{
+width:400px;
+height: 180px;
+}
+
+header{background:linear-gradient(90deg,#fafcfa,#f2f5f2);
+    color:rgb(249, 252, 250);padding:20px;
+    text-align:center;}
+
+nav{background:#050d40fb;
+    display:flex;flex-wrap:wrap;
+    justify-content:center;gap:10px;
+    padding:10px;}
+
+nav button{background:rgba(39, 234, 234, 0.749);
+    border:none;color:rgb(236, 244, 237);
+    padding:10px;border-radius:8px;
+    cursor:pointer;font-weight:bold;}
+nav button:hover{background:rgb(28, 99, 152);
+    color:rgb(90, 234, 231);}
+
+.container{max-width:1200px;
+    margin:auto;padding:20px;}
+
+section{display:none;
+    background:rgb(228, 232, 228);
+    padding:20px;
+    border-radius:12px;margin-bottom:20px;}
+section.active{display:block;}
+
+.cards{display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;}
+.card{background:#2e99bd;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;}
+
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:10px;margin-bottom:10px;}
+
+input{padding:6px;
+    border-radius:2px;    
+    border:1px solid #0d0671;}
+
+button{padding:8px;
+    border-radius:16px;
+    color:#22e6f1;
+    background-color: #031f5c;
+    border-radius:6px;cursor:pointer;}
+.action{background:rgb(11, 72, 142);
+    color:white;}
+.edit{background:rgb(60, 223, 229);
+    color:white;}
+.delete{background:rgb(49, 34, 149);
+    color:white;}
+
+table{width:100%;border-collapse:collapse;
+    margin-top:10px;}
+th,td{padding:10px;
+    border:4px solid #ddd;
+    text-align:center;}
+th{background:rgb(9, 0, 128);
+    color:white;}
+
+footer{text-align:center;
+    padding:20px;
+    color:rgb(14, 235, 243);
+   background:rgb(5, 1, 59);}
+

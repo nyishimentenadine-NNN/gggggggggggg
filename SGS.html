@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>STUDENT GRADING SYSTEM</title>
+<stayle>
+
+<link rel="stylesheet" href="naome .css">
+</stayle>   
+
+
+
+<body>
+    <header class="header">
+        <div class="logo-title"></div>
+        <img src="iap.svg.svg" alt="Logo" class="logo">
+        
+            <h1>STUDENT GRADING SYSTEM</h1>
+            <p>
+                LEVEL THREE SWD
+                
+            </p>
+    </div>
+</div>
+</header>
+<nav id="navbar">
+<button onclick="show('dashboard')">Dashboard</button>
+<button onclick="show('students')">Students</button>
+<button onclick="show('results')">Results</button>
+<button onclick="show('ranking')">Ranking</button>
+<button onclick="show('reports')">Reports</button>
+</nav>
+
+<div class="container">
+    
+<div class="container">
+
+</div>
+
+<!-- Dashboard  -->
+<section id="dashboard" class="active">
+<div class="cards">
+<div class="card"><h3 id="total">0</h3><p>Total Students</p></div>
+<div class="card"><h3 id="avg">0</h3><p>Average</p></div>
+<div class="card"><h3 id="top">None</h3><p>Top Student</p></div>
+<div class="card"><h3 id="pass">0%</h3><p>Pass Rate</p></div>
+</div>
+</section>
+
+<!-- Students -->
+<section id="students">
+<h2>Add / Edit Student</h2>
+
+<div class="form" >
+    
+<div class="form-container">
+
+    <div class="form-container">
+
+<div class="form-container">
+
+    <label>Name:</label>
+    <input type="text" id="name">
+
+    <label>JavaScript:</label>
+    <input type="number" id="m1">
+
+    <label>Graphics:</label>
+    <input type="number" id="m2">
+
+    <label>Web:</label>
+    <input type="number" id="m3">
+
+    <label>Game:</label>
+    <input type="number" id="m4">
+
+    <label>Project:</label>
+    <input type="number" id="m5">
+
+    <label>Math:</label>
+    <input type="number" id="m6">
+
+    <label>UI/UX:</label>
+    <input type="number" id="m7">
+
+    
+<button onclick="save()">Save</button>
+
+
+</div>
+</section>
+
+
+<!-- Results -->
+<section id="results">
+<h2>Results</h2>
+
+<table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Name</th>
+<th>Average</th>
+<th>Grade</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="body"></tbody>
+</table>
+</section>
+
+<!-- Student Details -->
+<section id="details">
+<h2>Student Details</h2>
+<div id="detailsBox"></div>
+<button onclick="show('results')">Back</button>
+</section>
+
+<!-- Ranking -->
+<section id="ranking">
+<h2>Top Ranking</h2>
+<div id="rank"></div>
+</section>
+
+
+<!-- Reports -->
+<section id="reports">
+<h2>Reports</h2>
+<p>Total: <span id="rtotal"></span></p>
+<p>Pass: <span id="rpass"></span></p>
+<p>Fail: <span id="rfail"></span></p>
+</section>
+
+
+<footer>EDUCATION IS THE KEY TO DEVELOPMENT </footer>
+
+<script src="dan.js"></script>
+
+</body>
+</html>
